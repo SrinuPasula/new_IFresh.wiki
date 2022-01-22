@@ -16,3 +16,21 @@ Ans: Angular is a development platform, built on TypeScript. As a platform, Angu
 * This is a component based UI approach
 * Developed considering mobile platform
 * Ease to create SEO friendly applications
+3.What is TypeScript?
+TypeScript is a typed superset of JavaScript created by Microsoft that adds optional types, classes, async/await, and many other features, and compiles to plain JavaScript. Angular built entirely in TypeScript and used as a primary language. You can install it globally as
+
+npm install -g typescript
+
+Let's see a simple example of TypeScript usage,
+function greeter(person: string) {
+    return "Hello, " + person;
+}
+
+let user = "Sudheer";
+
+document.body.innerHTML = greeter(user);
+The greeter method allows only string type as argument
+
+
+
+
