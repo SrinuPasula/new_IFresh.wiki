@@ -4,15 +4,15 @@ Ans: Angular is a development platform, built on TypeScript. As a platform, Angu
 
 ### AngularJS	
 
-It is based on MVC architecture
-It uses JavaScript to build the application
-Based on controllers concept
-Not a mobile friendly framework
-Difficulty in SEO friendly application development
+* It is based on MVC architecture
+* It uses JavaScript to build the application
+* Based on controllers concept
+* Not a mobile friendly framework
+* Difficulty in SEO friendly application development
 
 ### Angular
-This is based on Service/Controller
-Introduced the TypeScript to write the application
-This is a component based UI approach
-Developed considering mobile platform
-Ease to create SEO friendly applications
+* This is based on Service/Controller
+* Introduced the TypeScript to write the application
+* This is a component based UI approach
+* Developed considering mobile platform
+* Ease to create SEO friendly applications
